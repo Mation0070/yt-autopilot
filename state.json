@@ -51,7 +51,8 @@
   "Jim Ovia",
   "British American Tobacco",
   "The New Capital",
-  "Choppies"
+  "Choppies",
+  "Naguib Sawiris"
  ],
  "uploads": [
   {
@@ -553,6 +554,15 @@
    "date": "2026-11-28 11:46",
    "topic": "Choppies: The $100M Supermarket Collapse Across Africa",
    "wiki": "Choppies",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "Naguib Sawiris: The $6.4B Telecom War #Shorts",
+   "id": "c5EiAg1F7uk",
+   "date": "2026-11-28 17:48",
+   "topic": "Naguib Sawiris: The $6.6B Algerian Telecom Buyout Empire",
+   "wiki": "Naguib Sawiris",
    "graphics": 3
   }
  ],
