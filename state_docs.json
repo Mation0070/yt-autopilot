@@ -51,7 +51,8 @@
   "Neon",
   "Germanium",
   "Ajinomoto",
-  "Graphite"
+  "Graphite",
+  "General Dynamics Electric Boat"
  ],
  "uploads": [
   {
@@ -583,6 +584,15 @@
    "date": "2026-11-28 16:08",
    "topic": "The $30 Billion Battery Gatekeeper",
    "wiki": "Graphite",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "$71.6B Submarine Chokepoint #Shorts",
+   "id": "XYDeyI3LnRU",
+   "date": "2026-11-28 22:40",
+   "topic": "The $100 Billion Submarine Gatekeeper",
+   "wiki": "General Dynamics Electric Boat",
    "graphics": 3
   }
  ],
