@@ -52,7 +52,8 @@
   "Germanium",
   "Ajinomoto",
   "Graphite",
-  "General Dynamics Electric Boat"
+  "General Dynamics Electric Boat",
+  "Quantum computing"
  ],
  "uploads": [
   {
@@ -594,6 +595,15 @@
    "topic": "The $100 Billion Submarine Gatekeeper",
    "wiki": "General Dynamics Electric Boat",
    "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "The Quantum Computing Race: How Next-Gen Machines Could Break Encryption",
+   "id": "jJjMOU6fiIM",
+   "date": "2026-11-29 14:44",
+   "topic": "The $1 Trillion Quantum Race",
+   "wiki": "Quantum computing",
+   "graphics": 4
   }
  ],
  "insights": {
