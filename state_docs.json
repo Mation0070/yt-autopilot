@@ -53,7 +53,8 @@
   "Ajinomoto",
   "Graphite",
   "General Dynamics Electric Boat",
-  "Quantum computing"
+  "Quantum computing",
+  "Gotland"
  ],
  "uploads": [
   {
@@ -612,6 +613,15 @@
    "date": "2026-11-29 15:42",
    "topic": "The $1 Trillion Quantum Race",
    "wiki": "Quantum computing",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "The Baltic Sea's Strategic Island Chokepoint #Shorts",
+   "id": "PbhYa1c3ARg",
+   "date": "2026-11-29 22:50",
+   "topic": "The Baltic Sea's $10 Billion Island Chokepoint",
+   "wiki": "Gotland",
    "graphics": 3
   }
  ],
