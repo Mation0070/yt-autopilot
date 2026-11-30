@@ -54,7 +54,8 @@
   "Graphite",
   "General Dynamics Electric Boat",
   "Quantum computing",
-  "Gotland"
+  "Gotland",
+  "Tungsten"
  ],
  "uploads": [
   {
@@ -623,6 +624,15 @@
    "topic": "The Baltic Sea's $10 Billion Island Chokepoint",
    "wiki": "Gotland",
    "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "The $3B Tungsten Chokepoint #Shorts",
+   "id": "grpOAzjSYao",
+   "date": "2026-11-30 16:18",
+   "topic": "The $3B Tungsten Chokepoint",
+   "wiki": "Tungsten",
+   "graphics": 2
   }
  ],
  "insights": {
