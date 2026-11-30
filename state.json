@@ -596,24 +596,25 @@
   }
  ],
  "insights": {
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "learnings": [
-   "Anchor titles and hooks to famous names, political figures, or global corporate brands rather than generic descriptors.",
-   "Pair high dollar amounts with conflict or gamble words (e.g., '$1B Gamble', '$5.2B Fine') to drive higher initial click-throughs.",
-   "Eliminate generic 'Exposed:' phrasing without brand context, as these consistently yield under 5 views.",
-   "Optimize Short pacing for 45-60 seconds while keeping visual/script density high enough to maintain over 80% audience retention.",
-   "Fix long-form video openings: current long-form retention drops within the first 60 seconds (12% overall retention), requiring immediate story hooks instead of slow introductions.",
-   "Use the title format '[Entity/Person]: [High-Stakes Action or Financial Consequence]' for maximum clarity and intrigue."
+   "Format titles with named prominent figures, exact dollar amounts, and tension words (e.g., 'Paul Kagame's $1B RwandAir Gamble' or 'Kenya Airways: The $940M Debt Crisis Report').",
+   "Focus heavily on African aviation business stories and national debt gambles, which consistently generate the highest view counts.",
+   "Hook viewers within the first 3 seconds using personal stakes or dramatic conflict (e.g., Strive Masiyiwa vs Mugabe) to push retention above 100%.",
+   "Temporarily pause long-form video production; long-form uploads average <20 views and <30% retention while requiring far more effort.",
+   "Keep Shorts scripting fast-paced and under 40 seconds unless the narrative complexity warrants longer viewer retention.",
+   "Attach specific corporate or government entity names to titles instead of generic phrases like 'Exposed: The Oil Bribery Scam'."
   ],
   "double_down": [
-   "Profiles of national airline bets and infrastructure gambles (e.g., Kenya Airways, Ethiopian Airlines expansion, South African Airways history).",
-   "High-stakes tech and telecom corporate wars in Africa (e.g., Safaricom vs regulators, MTN international fines, Airtel battles).",
-   "Billionaire origin stories paired with explicit net-worth figures (e.g., Strive Masiyiwa, Aliko Dangote, Patrice Motsepe)."
+   "African aviation industry collapses, bailouts, and fleet expansion gambles",
+   "Billionaire vs government rivalries and state capture business sagas",
+   "High-stakes national infrastructure bets and new capital developments across Africa",
+   "Dramatic corporate acquisition origin stories featuring clear dollar figures (e.g., Naspers Tencent, Paystack deal)"
   ],
   "avoid": [
-   "Generic scandal titles lacking specific names (e.g., 'Exposed: The Oil Bribery Scam', 'Exposed: $5B Looted').",
-   "Unedited long-form formats without aggressive pacing or strong early retention hooks.",
-   "Shorts shorter than 20 seconds that fail to build a narrative arc or retain view percentage."
+   "Long-form deep dives before building an established audience base via Shorts",
+   "Vague headline-style titles without named figures, companies, or dollar amounts",
+   "Dry financial reporting on corporate balance sheets lacking a central human antagonist or protagonist"
   ]
  },
  "teased": [
