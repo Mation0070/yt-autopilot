@@ -55,7 +55,8 @@
   "General Dynamics Electric Boat",
   "Quantum computing",
   "Gotland",
-  "Tungsten"
+  "Tungsten",
+  "Tokyo Electron"
  ],
  "uploads": [
   {
@@ -633,6 +634,15 @@
    "topic": "The $3B Tungsten Chokepoint",
    "wiki": "Tungsten",
    "graphics": 2
+  },
+  {
+   "kind": "short",
+   "title": "US vs China: Japan's $114.6B Chip Chokepoint #Shorts",
+   "id": "LSS37P7LbSk",
+   "date": "2026-11-30 23:03",
+   "topic": "Japan’s $150B Chip Equipment Blockade",
+   "wiki": "Tokyo Electron",
+   "graphics": 3
   }
  ],
  "insights": {
