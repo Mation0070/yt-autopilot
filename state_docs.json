@@ -56,7 +56,8 @@
   "Quantum computing",
   "Gotland",
   "Tungsten",
-  "Tokyo Electron"
+  "Tokyo Electron",
+  "Centrus Energy"
  ],
  "uploads": [
   {
@@ -643,6 +644,15 @@
    "topic": "Japan’s $150B Chip Equipment Blockade",
    "wiki": "Tokyo Electron",
    "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "Russia's $3B Nuclear Fuel Trap: The Race to Power the Future",
+   "id": "CBOIRjBxFlo",
+   "date": "2026-12-01 15:36",
+   "topic": "Russia's $2.7B Nuclear Fuel Trap",
+   "wiki": "Centrus Energy",
+   "graphics": 11
   }
  ],
  "insights": {
