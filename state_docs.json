@@ -57,7 +57,8 @@
   "Gotland",
   "Tungsten",
   "Tokyo Electron",
-  "Centrus Energy"
+  "Centrus Energy",
+  "Lam Research"
  ],
  "uploads": [
   {
@@ -661,6 +662,15 @@
    "date": "2026-12-01 16:59",
    "topic": "Russia's $2.7B Nuclear Fuel Trap",
    "wiki": "Centrus Energy",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "US-China Chip War: Inside Fremont's Silicon Giant #Shorts",
+   "id": "0jLQbswqBJc",
+   "date": "2026-12-01 23:38",
+   "topic": "Silicon Valley's $50B Chip Equipment Blockade",
+   "wiki": "Lam Research",
    "graphics": 3
   }
  ],
