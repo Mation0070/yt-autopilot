@@ -59,7 +59,8 @@
   "Binance",
   "Air Zimbabwe",
   "Sanusi Lamido Sanusi",
-  "Eko Atlantic"
+  "Eko Atlantic",
+  "TAAG Angola Airlines"
  ],
  "uploads": [
   {
@@ -651,6 +652,15 @@
    "date": "2026-12-02 13:07",
    "topic": "Eko Atlantic: Gilbert Chagoury's $6B Ocean Megacity Gamble",
    "wiki": "Eko Atlantic",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "Angola's $3.8B Aviation Gamble #Shorts",
+   "id": "t6Zum-I2HHE",
+   "date": "2026-12-02 19:06",
+   "topic": "João Lourenço's $500M TAAG Angola Airline Bet",
+   "wiki": "TAAG Angola Airlines",
    "graphics": 3
   }
  ],
