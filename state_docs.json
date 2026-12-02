@@ -58,7 +58,8 @@
   "Tungsten",
   "Tokyo Electron",
   "Centrus Energy",
-  "Lam Research"
+  "Lam Research",
+  "RDX"
  ],
  "uploads": [
   {
@@ -671,6 +672,15 @@
    "date": "2026-12-01 23:38",
    "topic": "Silicon Valley's $50B Chip Equipment Blockade",
    "wiki": "Lam Research",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "The Pentagon's $5B Shell Shortage #Shorts",
+   "id": "ZZJmvp7SGXU",
+   "date": "2026-12-02 17:06",
+   "topic": "The Pentagon's $5B Shell Shortage: RDX Energetic Materials",
+   "wiki": "RDX",
    "graphics": 3
   }
  ],
