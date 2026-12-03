@@ -61,7 +61,8 @@
   "Sanusi Lamido Sanusi",
   "Eko Atlantic",
   "TAAG Angola Airlines",
-  "Uganda Airlines"
+  "Uganda Airlines",
+  "Air Mauritius"
  ],
  "uploads": [
   {
@@ -671,6 +672,15 @@
    "date": "2026-12-03 13:31",
    "topic": "Yoweri Museveni’s $300M Uganda Airlines Revival Gamble",
    "wiki": "Uganda Airlines",
+   "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "Air Mauritius $300M Bailout: How a Pandemic Nearly Sank an Island",
+   "id": "V3QV1uR2MxE",
+   "date": "2026-12-03 17:18",
+   "topic": "Air Mauritius: The $300M Bailout Crisis That Nearly Destroyed an Island's Flagship",
+   "wiki": "Air Mauritius",
    "graphics": 3
   }
  ],
