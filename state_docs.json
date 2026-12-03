@@ -59,7 +59,8 @@
   "Tokyo Electron",
   "Centrus Energy",
   "Lam Research",
-  "RDX"
+  "RDX",
+  "MP Materials"
  ],
  "uploads": [
   {
@@ -681,6 +682,15 @@
    "date": "2026-12-02 17:06",
    "topic": "The Pentagon's $5B Shell Shortage: RDX Energetic Materials",
    "wiki": "RDX",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "The Pentagon's Rare Earth Magnet Trap #Shorts",
+   "id": "xjH-ubqbiPo",
+   "date": "2026-12-03 00:09",
+   "topic": "The Pentagon's $10B Fighter Jet Magnet Trap",
+   "wiki": "MP Materials",
    "graphics": 3
   }
  ],
