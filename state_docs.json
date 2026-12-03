@@ -60,7 +60,8 @@
   "Centrus Energy",
   "Lam Research",
   "RDX",
-  "MP Materials"
+  "MP Materials",
+  "QatarEnergy"
  ],
  "uploads": [
   {
@@ -691,6 +692,15 @@
    "date": "2026-12-03 00:09",
    "topic": "The Pentagon's $10B Fighter Jet Magnet Trap",
    "wiki": "MP Materials",
+   "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "$30B LNG Fortress: How Qatar Became Europe’s Energy Shield",
+   "id": "ed03U3Mvb2o",
+   "date": "2026-12-03 15:59",
+   "topic": "Qatar’s $30B LNG Empire: The Fortress Powering Europe",
+   "wiki": "QatarEnergy",
    "graphics": 3
   }
  ],
