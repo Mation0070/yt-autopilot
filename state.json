@@ -60,7 +60,8 @@
   "Air Zimbabwe",
   "Sanusi Lamido Sanusi",
   "Eko Atlantic",
-  "TAAG Angola Airlines"
+  "TAAG Angola Airlines",
+  "Uganda Airlines"
  ],
  "uploads": [
   {
@@ -661,6 +662,15 @@
    "date": "2026-12-02 19:06",
    "topic": "João Lourenço's $500M TAAG Angola Airline Bet",
    "wiki": "TAAG Angola Airlines",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "The $330M Uganda Airlines Gamble #Shorts",
+   "id": "EVXfGNTNARs",
+   "date": "2026-12-03 13:31",
+   "topic": "Yoweri Museveni’s $300M Uganda Airlines Revival Gamble",
+   "wiki": "Uganda Airlines",
    "graphics": 3
   }
  ],
