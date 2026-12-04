@@ -63,7 +63,8 @@
   "TAAG Angola Airlines",
   "Uganda Airlines",
   "Air Mauritius",
-  "Asky Airlines"
+  "Asky Airlines",
+  "Air Senegal"
  ],
  "uploads": [
   {
@@ -700,6 +701,15 @@
    "date": "2026-12-04 19:45",
    "topic": "Gervais Djondo’s $40M ASKY Airlines Masterstroke",
    "wiki": "Asky Airlines",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "Macky Sall's Air Senegal Gamble #Shorts",
+   "id": "_NXnbSoaR2A",
+   "date": "2026-12-04 23:45",
+   "topic": "Macky Sall's $800M Air Senegal Expansion Gamble",
+   "wiki": "Air Senegal",
    "graphics": 3
   }
  ],
