@@ -62,7 +62,8 @@
   "Eko Atlantic",
   "TAAG Angola Airlines",
   "Uganda Airlines",
-  "Air Mauritius"
+  "Air Mauritius",
+  "Asky Airlines"
  ],
  "uploads": [
   {
@@ -690,6 +691,15 @@
    "date": "2026-12-03 18:58",
    "topic": "Air Mauritius: The $300M Bailout Crisis That Nearly Destroyed an Island's Flagship",
    "wiki": "Air Mauritius",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "Gervais Djondo's $30M ASKY Airline Masterstroke #Shorts",
+   "id": "Ten4exTm7V0",
+   "date": "2026-12-04 19:45",
+   "topic": "Gervais Djondo’s $40M ASKY Airlines Masterstroke",
+   "wiki": "Asky Airlines",
    "graphics": 3
   }
  ],
