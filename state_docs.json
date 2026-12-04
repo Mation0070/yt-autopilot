@@ -61,7 +61,8 @@
   "Lam Research",
   "RDX",
   "MP Materials",
-  "QatarEnergy"
+  "QatarEnergy",
+  "Suwałki Gap"
  ],
  "uploads": [
   {
@@ -711,6 +712,15 @@
    "topic": "Qatar’s $30B LNG Empire: The Fortress Powering Europe",
    "wiki": "QatarEnergy",
    "graphics": 2
+  },
+  {
+   "kind": "short",
+   "title": "NATO's $1T Defense Trap: The Suwałki Gap #Shorts",
+   "id": "rCMo-BbmJb0",
+   "date": "2026-12-04 11:12",
+   "topic": "NATO's $1T Defense Chokepoint: The 60-Mile Suwałki Gap Trap",
+   "wiki": "Suwałki Gap",
+   "graphics": 3
   }
  ],
  "insights": {
