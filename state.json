@@ -64,7 +64,8 @@
   "Uganda Airlines",
   "Air Mauritius",
   "Asky Airlines",
-  "Air Senegal"
+  "Air Senegal",
+  "Fastjet"
  ],
  "uploads": [
   {
@@ -710,6 +711,15 @@
    "date": "2026-12-04 23:45",
    "topic": "Macky Sall's $800M Air Senegal Expansion Gamble",
    "wiki": "Air Senegal",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "Sir Stelios: The $85M Fastjet Turmoil #Shorts",
+   "id": "knE5JiFzZHs",
+   "date": "2026-12-05 19:06",
+   "topic": "Sir Stelios's $300M Fastjet Disaster in Africa",
+   "wiki": "Fastjet",
    "graphics": 3
   }
  ],
