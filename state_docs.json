@@ -64,7 +64,8 @@
   "QatarEnergy",
   "Suwałki Gap",
   "Diego Garcia",
-  "Northrop Grumman B-21 Raider"
+  "Northrop Grumman B-21 Raider",
+  "Hanwha Aerospace"
  ],
  "uploads": [
   {
@@ -741,6 +742,15 @@
    "topic": "The Pentagon's $203B Stealth Gamble: Northrop's B-21 Raider",
    "wiki": "Northrop Grumman B-21 Raider",
    "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "South Korea's Global Defense Blitz: The Artillery Arsenal Shakeup",
+   "id": "RkbohQdDoik",
+   "date": "2026-12-05 21:23",
+   "topic": "South Korea's $30B Defense Blitz",
+   "wiki": "Hanwha Aerospace",
+   "graphics": 13
   }
  ],
  "insights": {
