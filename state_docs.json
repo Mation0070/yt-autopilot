@@ -63,7 +63,8 @@
   "MP Materials",
   "QatarEnergy",
   "Suwałki Gap",
-  "Diego Garcia"
+  "Diego Garcia",
+  "Northrop Grumman B-21 Raider"
  ],
  "uploads": [
   {
@@ -731,6 +732,15 @@
    "topic": "Diego Garcia: The Pentagon's $3B Fortress Dispute",
    "wiki": "Diego Garcia",
    "graphics": 2
+  },
+  {
+   "kind": "short",
+   "title": "The Pentagon's $203B Stealth Gamble #Shorts",
+   "id": "ahCIdufmUP0",
+   "date": "2026-12-05 03:19",
+   "topic": "The Pentagon's $203B Stealth Gamble: Northrop's B-21 Raider",
+   "wiki": "Northrop Grumman B-21 Raider",
+   "graphics": 3
   }
  ],
  "insights": {
