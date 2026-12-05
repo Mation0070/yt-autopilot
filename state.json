@@ -65,7 +65,8 @@
   "Air Mauritius",
   "Asky Airlines",
   "Air Senegal",
-  "Fastjet"
+  "Fastjet",
+  "Air Namibia"
  ],
  "uploads": [
   {
@@ -721,6 +722,15 @@
    "topic": "Sir Stelios's $300M Fastjet Disaster in Africa",
    "wiki": "Fastjet",
    "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "Namibia's $550M Aviation Crisis: Why Air Namibia Was Erased",
+   "id": "BB0g4JRM-i4",
+   "date": "2026-12-05 21:56",
+   "topic": "Hage Geingob’s $350M Aviation Nightmare: Why Air Namibia Was Erased",
+   "wiki": "Air Namibia",
+   "graphics": 5
   }
  ],
  "insights": {
