@@ -65,7 +65,8 @@
   "Suwałki Gap",
   "Diego Garcia",
   "Northrop Grumman B-21 Raider",
-  "Hanwha Aerospace"
+  "Hanwha Aerospace",
+  "Cable layer"
  ],
  "uploads": [
   {
@@ -760,6 +761,15 @@
    "topic": "South Korea's $30B Defense Blitz",
    "wiki": "Hanwha Aerospace",
    "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "The Secret Fleet Powering the Global Internet #Shorts",
+   "id": "d03A41XCPBo",
+   "date": "2026-12-06 02:59",
+   "topic": "The $10B Undersea Cable War: Inside SubCom's Secret Fleet",
+   "wiki": "Cable layer",
+   "graphics": 1
   }
  ],
  "insights": {
