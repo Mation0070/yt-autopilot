@@ -66,7 +66,8 @@
   "Diego Garcia",
   "Northrop Grumman B-21 Raider",
   "Hanwha Aerospace",
-  "Cable layer"
+  "Cable layer",
+  "Thai Canal"
  ],
  "uploads": [
   {
@@ -770,6 +771,15 @@
    "topic": "The $10B Undersea Cable War: Inside SubCom's Secret Fleet",
    "wiki": "Cable layer",
    "graphics": 1
+  },
+  {
+   "kind": "short",
+   "title": "China's $28B Thai Canal Gamble #Shorts",
+   "id": "f8lozuz9m3s",
+   "date": "2026-12-06 22:26",
+   "topic": "China's $30B Thai Canal Gamble: Bypassing the US Navy",
+   "wiki": "Thai Canal",
+   "graphics": 3
   }
  ],
  "insights": {
