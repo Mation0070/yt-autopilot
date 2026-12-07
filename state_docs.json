@@ -67,7 +67,8 @@
   "Northrop Grumman B-21 Raider",
   "Hanwha Aerospace",
   "Cable layer",
-  "Thai Canal"
+  "Thai Canal",
+  "Rotax"
  ],
  "uploads": [
   {
@@ -779,6 +780,15 @@
    "date": "2026-12-06 22:26",
    "topic": "China's $30B Thai Canal Gamble: Bypassing the US Navy",
    "wiki": "Thai Canal",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "The Drone Engine Chokepoint #Shorts",
+   "id": "sIOrh95MYjM",
+   "date": "2026-12-07 03:10",
+   "topic": "The $30B Drone Engine Monopoly Fueling Both Sides",
+   "wiki": "Rotax",
    "graphics": 3
   }
  ],
