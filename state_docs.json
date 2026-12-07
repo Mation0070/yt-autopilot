@@ -793,26 +793,24 @@
   }
  ],
  "insights": {
-  "date": "2026-11-30",
+  "date": "2026-12-07",
   "learnings": [
-   "Lead Shorts titles with specific large dollar figures ($25B, $100B) paired with high-tension framing ('Trap', 'Chokepoint', 'Gamble').",
-   "Focus on defense tech, national security, and semiconductor geopolitics (US vs. China, Pentagon, TSMC, Military Aviation) rather than general corporate history.",
-   "Optimize Shorts pacing for a minimum 75%+ average view percentage; videos exceeding this threshold consistently cross 400+ views.",
-   "Name drop specific strategic players or places (TSMC, Idaho, Pentagon, Russia, China) in the title rather than abstract concepts.",
-   "Pause standalone long-form publishing until a Short reliably breaks 10,000+ views, then use the winning Short concept as a validated long-form topic.",
-   "Avoid soft consumer/lifestyle business topics (luxury goods, diamonds, wholesale hubs) which draw minimal viewer interest compared to military infrastructure."
+   "Lead titles with high-stakes tension words: 'Chokepoint', 'Trap', 'Gamble', and 'War' consistently out-click passive topic descriptions.",
+   "Include specific, large dollar amounts in the title (e.g., '$114.6B', '$30 Billion', '$4.3B') to establish clear narrative scale.",
+   "Prioritize topics around U.S. vs. China technology rivalries, defense supply bottlenecks, and semiconductor supply chains.",
+   "Aim for Shorts duration around 40–50 seconds with fast pacing to consistently cross the 70%+ Average Percentage Viewed threshold required for algorithmic push.",
+   "Avoid launching standalone long-form videos without leveraging Shorts as a top-of-funnel driver, as unpromoted long-form currently gets minimal impression distribution.",
+   "Integrate a clear subscribe hook mid-way or at the end of high-retention Shorts to improve subscriber conversion (currently low across most videos)."
   ],
   "double_down": [
-   "US-China Semiconductor War: '$500B Chip Blockade' or 'Taiwan's $1T Shield'",
-   "Pentagon Supply Line Vulnerabilities: 'The $10B Titanium Defense Trap'",
-   "Critical Maritime & Energy Chokepoints: 'The $200B Red Sea Shipping Bottleneck'",
-   "AI Hardware Geopolitics: 'ASML's $350B Monopolistic Chokepoint'"
+   "U.S. vs. China semiconductor wars (ASML, TSMC expansions, rare earth & battery tech chokepoints)",
+   "Pentagon defense procurement vulnerabilities (submarine shipyards, naval carrier bottlenecks, stealth aircraft funding)",
+   "Critical resource and logistics traps (Strait of Malacca/Hormuz, military radar metals, defense munition shortages)"
   ],
   "avoid": [
-   "Consumer luxury empire overviews (e.g., LVMH, Diamond monopoly stories)",
-   "Abstract financial messaging or commodity wholesale topics lacking military/geopolitical stakes (e.g., SWIFT networks, Yiwu trade hubs)",
-   "Generic titles missing monetary values or high-stakes key terms ('The Critical Element Behind Modern Defense')",
-   "Unpromoted long-form videos published without a corresponding viral Short to drive initial traffic"
+   "Generic corporate history profiles without a strong conflict thesis (e.g., general wholesale hub stories, standard biotech/pharma profiles)",
+   "Passive titles that sound like news summaries rather than strategic thrillers (e.g., 'Palantir: Data Integration and Modern Defense')",
+   "Publishing long-form video essays before building a larger baseline of loyal Shorts subscribers"
   ]
  },
  "teased": [
@@ -832,6 +830,6 @@
   "RkbohQdDoik"
  ],
  "tuning": {
-  "long_minutes": 12
+  "long_minutes": 11
  }
 }
