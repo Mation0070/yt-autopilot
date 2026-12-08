@@ -68,7 +68,8 @@
   "Hanwha Aerospace",
   "Cable layer",
   "Thai Canal",
-  "Rotax"
+  "Rotax",
+  "Advantest"
  ],
  "uploads": [
   {
@@ -790,6 +791,15 @@
    "topic": "The $30B Drone Engine Monopoly Fueling Both Sides",
    "wiki": "Rotax",
    "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "The Japanese Chokepoint Behind AI Chips",
+   "id": "wtps936EIdY",
+   "date": "2026-12-08 03:00",
+   "topic": "The $40B Chip Testing Chokepoint: Japan's Secret Weapon",
+   "wiki": "Advantest",
+   "graphics": 8
   }
  ],
  "insights": {
