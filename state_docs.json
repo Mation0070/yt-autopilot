@@ -69,7 +69,8 @@
   "Cable layer",
   "Thai Canal",
   "Rotax",
-  "Advantest"
+  "Advantest",
+  "Magnesium"
  ],
  "uploads": [
   {
@@ -808,6 +809,15 @@
    "date": "2026-12-08 04:03",
    "topic": "The $40B Chip Testing Chokepoint: Japan's Secret Weapon",
    "wiki": "Advantest",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "The $30.7 Trillion Magnesium Chokepoint #Shorts",
+   "id": "Tr0SR19rsB4",
+   "date": "2026-12-08 07:36",
+   "topic": "The 90% Magnesium Chokepoint",
+   "wiki": "Magnesium",
    "graphics": 3
   }
  ],
