@@ -69,7 +69,8 @@
   "Air Namibia",
   "Dan Gertler",
   "Kudakwashe Tagwirei",
-  "EgyptAir"
+  "EgyptAir",
+  "Simandou"
  ],
  "uploads": [
   {
@@ -770,6 +771,15 @@
    "topic": "Hosni Mubarak's $3 Billion EgyptAir Turmoil",
    "wiki": "EgyptAir",
    "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "Alpha Condé's $20 Billion Simandou Mine Gamble",
+   "id": "P68M7CPpJqk",
+   "date": "2026-12-08 03:47",
+   "topic": "Alpha Condé's $20 Billion Simandou Mine Turmoil",
+   "wiki": "Simandou",
+   "graphics": 7
   }
  ],
  "insights": {
