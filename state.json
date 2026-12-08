@@ -68,7 +68,8 @@
   "Fastjet",
   "Air Namibia",
   "Dan Gertler",
-  "Kudakwashe Tagwirei"
+  "Kudakwashe Tagwirei",
+  "EgyptAir"
  ],
  "uploads": [
   {
@@ -759,6 +760,15 @@
    "date": "2026-12-06 23:16",
    "topic": "Kudakwashe Tagwirei: Zimbabwe's $3B Fuel Monopoly King",
    "wiki": "Kudakwashe Tagwirei",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "EgyptAir Turmoil #Shorts",
+   "id": "lSwftSFDOLU",
+   "date": "2026-12-08 00:30",
+   "topic": "Hosni Mubarak's $3 Billion EgyptAir Turmoil",
+   "wiki": "EgyptAir",
    "graphics": 3
   }
  ],
