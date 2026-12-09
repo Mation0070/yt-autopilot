@@ -71,7 +71,8 @@
   "Rotax",
   "Advantest",
   "Magnesium",
-  "Electromagnetic Aircraft Launch System"
+  "Electromagnetic Aircraft Launch System",
+  "Martin-Baker"
  ],
  "uploads": [
   {
@@ -828,6 +829,15 @@
    "date": "2026-12-09 01:15",
    "topic": "The Navy’s $13 Billion Supercarrier Catapult Gamble",
    "wiki": "Electromagnetic Aircraft Launch System",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "The Secret Fighter Jet Chokepoint #Shorts",
+   "id": "VnEJr8VqwKw",
+   "date": "2026-12-09 06:26",
+   "topic": "The $12 Billion Fighter Jet Chokepoint: Martin-Baker",
+   "wiki": "Martin-Baker",
    "graphics": 3
   }
  ],
