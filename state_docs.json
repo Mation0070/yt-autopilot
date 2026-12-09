@@ -70,7 +70,8 @@
   "Thai Canal",
   "Rotax",
   "Advantest",
-  "Magnesium"
+  "Magnesium",
+  "Electromagnetic Aircraft Launch System"
  ],
  "uploads": [
   {
@@ -818,6 +819,15 @@
    "date": "2026-12-08 07:36",
    "topic": "The 90% Magnesium Chokepoint",
    "wiki": "Magnesium",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "The Navy's $13B Supercarrier Gamble #Shorts",
+   "id": "y989DZ98mbE",
+   "date": "2026-12-09 01:15",
+   "topic": "The Navy’s $13 Billion Supercarrier Catapult Gamble",
+   "wiki": "Electromagnetic Aircraft Launch System",
    "graphics": 3
   }
  ],
