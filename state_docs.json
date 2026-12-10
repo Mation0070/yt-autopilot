@@ -72,7 +72,8 @@
   "Advantest",
   "Magnesium",
   "Electromagnetic Aircraft Launch System",
-  "Martin-Baker"
+  "Martin-Baker",
+  "Cadence Design Systems"
  ],
  "uploads": [
   {
@@ -839,6 +840,15 @@
    "topic": "The $12 Billion Fighter Jet Chokepoint: Martin-Baker",
    "wiki": "Martin-Baker",
    "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "The Invisible Chokepoint: Inside Washington’s Chip Design Trap",
+   "id": "Mt3GClP4j2M",
+   "date": "2026-12-10 04:10",
+   "topic": "The $85 Billion Software Trap: The Silent War to Cut China Off From Chip Design",
+   "wiki": "Cadence Design Systems",
+   "graphics": 7
   }
  ],
  "insights": {
