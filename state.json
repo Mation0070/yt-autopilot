@@ -72,7 +72,8 @@
   "EgyptAir",
   "Simandou",
   "Air Tanzania",
-  "Eskom"
+  "Eskom",
+  "Transnet"
  ],
  "uploads": [
   {
@@ -809,6 +810,15 @@
    "topic": "Brian Molefe's $26 Billion Eskom Debt Turmoil",
    "wiki": "Eskom",
    "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "Ramaphosa's Transnet Crisis",
+   "id": "0-u32K6KCEs",
+   "date": "2026-12-10 05:16",
+   "topic": "Cyril Ramaphosa's $7 Billion Transnet Debt Crisis",
+   "wiki": "Transnet",
+   "graphics": 4
   }
  ],
  "insights": {
