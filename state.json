@@ -73,7 +73,8 @@
   "Simandou",
   "Air Tanzania",
   "Eskom",
-  "Transnet"
+  "Transnet",
+  "Cabo Verde Airlines"
  ],
  "uploads": [
   {
@@ -827,6 +828,15 @@
    "date": "2026-12-10 06:36",
    "topic": "Cyril Ramaphosa's $7 Billion Transnet Debt Crisis",
    "wiki": "Transnet",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "Silva's Cabo Verde Airlines Gamble #Shorts",
+   "id": "6s0AQ3fF8CQ",
+   "date": "2026-12-11 04:11",
+   "topic": "Ulisses Correia e Silva's $150 Million Cabo Verde Airlines Gamble",
+   "wiki": "Cabo Verde Airlines",
    "graphics": 3
   }
  ],
