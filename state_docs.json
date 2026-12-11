@@ -75,7 +75,8 @@
   "Martin-Baker",
   "Cadence Design Systems",
   "DP World",
-  "Kongsberg Gruppen"
+  "Kongsberg Gruppen",
+  "KLA Corporation"
  ],
  "uploads": [
   {
@@ -877,6 +878,15 @@
    "date": "2026-12-11 07:34",
    "topic": "The $16B Arctic Missile Shield: Kongsberg's NATO Defense Gamble",
    "wiki": "Kongsberg Gruppen",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "The $200B Microchip Yield Chokepoint #Shorts",
+   "id": "aQqfdMYhkzY",
+   "date": "2026-12-11 11:29",
+   "topic": "The $10B Microchip Yield Chokepoint",
+   "wiki": "KLA Corporation",
    "graphics": 3
   }
  ],
