@@ -74,7 +74,8 @@
   "Air Tanzania",
   "Eskom",
   "Transnet",
-  "Cabo Verde Airlines"
+  "Cabo Verde Airlines",
+  "Denel"
  ],
  "uploads": [
   {
@@ -837,6 +838,15 @@
    "date": "2026-12-11 04:11",
    "topic": "Ulisses Correia e Silva's $150 Million Cabo Verde Airlines Gamble",
    "wiki": "Cabo Verde Airlines",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "How State Capture Nearly Broke South Africa's Arms Giant #Shorts",
+   "id": "cx4058FZHHA",
+   "date": "2026-12-11 08:24",
+   "topic": "Denel's $200 Million State Arms Bailout Turmoil",
+   "wiki": "Denel",
    "graphics": 3
   }
  ],
