@@ -74,7 +74,8 @@
   "Electromagnetic Aircraft Launch System",
   "Martin-Baker",
   "Cadence Design Systems",
-  "DP World"
+  "DP World",
+  "Kongsberg Gruppen"
  ],
  "uploads": [
   {
@@ -868,6 +869,15 @@
    "topic": "DP World’s $50B Port Empire: The Global Supply Chain Gamble",
    "wiki": "DP World",
    "graphics": 2
+  },
+  {
+   "kind": "short",
+   "title": "NATO's Arctic Missile Chokepoint #Shorts",
+   "id": "9fmsk3Bd4iw",
+   "date": "2026-12-11 07:34",
+   "topic": "The $16B Arctic Missile Shield: Kongsberg's NATO Defense Gamble",
+   "wiki": "Kongsberg Gruppen",
+   "graphics": 3
   }
  ],
  "insights": {
