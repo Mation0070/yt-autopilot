@@ -76,7 +76,8 @@
   "Cadence Design Systems",
   "DP World",
   "Kongsberg Gruppen",
-  "KLA Corporation"
+  "KLA Corporation",
+  "L3Harris"
  ],
  "uploads": [
   {
@@ -888,6 +889,15 @@
    "topic": "The $10B Microchip Yield Chokepoint",
    "wiki": "KLA Corporation",
    "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "The $40B Defense Chokepoint: How L3Harris Built a Monopoly",
+   "id": "drxRlOAyNjI",
+   "date": "2026-12-12 06:42",
+   "topic": "The $40B Electronic Warfare Gamble: How L3Harris Built a Defense Monopoly",
+   "wiki": "L3Harris",
+   "graphics": 6
   }
  ],
  "insights": {
