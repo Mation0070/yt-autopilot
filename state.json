@@ -76,7 +76,8 @@
   "Transnet",
   "Cabo Verde Airlines",
   "Denel",
-  "Entebbe International Airport"
+  "Entebbe International Airport",
+  "Tongaat Hulett"
  ],
  "uploads": [
   {
@@ -858,6 +859,15 @@
    "topic": "Yoweri Museveni's $200 Million Entebbe Airport Gamble",
    "wiki": "Entebbe International Airport",
    "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "Peter Staude's R4.5B Tongaat Hulett Collapse",
+   "id": "0lwRwOZ57R0",
+   "date": "2026-12-12 07:15",
+   "topic": "Peter Staude's $1.5 Billion Tongaat Hulett Collapse",
+   "wiki": "Tongaat Hulett",
+   "graphics": 8
   }
  ],
  "insights": {
