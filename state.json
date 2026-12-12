@@ -75,7 +75,8 @@
   "Eskom",
   "Transnet",
   "Cabo Verde Airlines",
-  "Denel"
+  "Denel",
+  "Entebbe International Airport"
  ],
  "uploads": [
   {
@@ -847,6 +848,15 @@
    "date": "2026-12-11 08:24",
    "topic": "Denel's $200 Million State Arms Bailout Turmoil",
    "wiki": "Denel",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "Uganda's $200M Entebbe Airport Gamble #Shorts",
+   "id": "H6fNUNa8Vh8",
+   "date": "2026-12-12 03:59",
+   "topic": "Yoweri Museveni's $200 Million Entebbe Airport Gamble",
+   "wiki": "Entebbe International Airport",
    "graphics": 3
   }
  ],
