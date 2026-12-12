@@ -77,7 +77,8 @@
   "DP World",
   "Kongsberg Gruppen",
   "KLA Corporation",
-  "L3Harris"
+  "L3Harris",
+  "Nammo"
  ],
  "uploads": [
   {
@@ -907,6 +908,15 @@
    "topic": "The $40B Electronic Warfare Gamble: How L3Harris Built a Defense Monopoly",
    "wiki": "L3Harris",
    "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "The 155mm Artillery Challenge #Shorts",
+   "id": "dtF9bZ8FKqo",
+   "date": "2026-12-12 11:50",
+   "topic": "The $2.5B Artillery War: How TikTok Paralyzed Nammo",
+   "wiki": "Nammo",
+   "graphics": 2
   }
  ],
  "insights": {
