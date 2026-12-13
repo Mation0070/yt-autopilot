@@ -78,7 +78,8 @@
   "Kongsberg Gruppen",
   "KLA Corporation",
   "L3Harris",
-  "Nammo"
+  "Nammo",
+  "Constellation Energy"
  ],
  "uploads": [
   {
@@ -917,6 +918,15 @@
    "topic": "The $2.5B Artillery War: How TikTok Paralyzed Nammo",
    "wiki": "Nammo",
    "graphics": 2
+  },
+  {
+   "kind": "short",
+   "title": "Microsoft's $1.6B Nuclear Gamble #Shorts",
+   "id": "JvZL37YsUho",
+   "date": "2026-12-13 05:57",
+   "topic": "Microsoft's $1.6B Nuclear Gamble: The AI Power War",
+   "wiki": "Constellation Energy",
+   "graphics": 3
   }
  ],
  "insights": {
