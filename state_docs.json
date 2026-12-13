@@ -79,7 +79,8 @@
   "KLA Corporation",
   "L3Harris",
   "Nammo",
-  "Constellation Energy"
+  "Constellation Energy",
+  "Electrical steel"
  ],
  "uploads": [
   {
@@ -926,6 +927,15 @@
    "date": "2026-12-13 05:57",
    "topic": "Microsoft's $1.6B Nuclear Gamble: The AI Power War",
    "wiki": "Constellation Energy",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "The Hidden Grid Chokepoint: The AI Power Bottleneck #Shorts",
+   "id": "7cJrprdctso",
+   "date": "2026-12-13 09:29",
+   "topic": "The $4.2B Grid Chokepoint: The AI Blackout War",
+   "wiki": "Electrical steel",
    "graphics": 3
   }
  ],
