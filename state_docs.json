@@ -81,7 +81,8 @@
   "Nammo",
   "Constellation Energy",
   "Electrical steel",
-  "Semiconductor Manufacturing International Corporation"
+  "Semiconductor Manufacturing International Corporation",
+  "Nanoimprint lithography"
  ],
  "uploads": [
   {
@@ -955,6 +956,15 @@
    "date": "2026-12-14 05:30",
    "topic": "War: The $10B SMIC Gamble Breaking the US Chip Blockade",
    "wiki": "Semiconductor Manufacturing International Corporation",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "Canon's Chip Machine Gamble #Shorts",
+   "id": "HdXXvVfNlmw",
+   "date": "2026-12-14 09:56",
+   "topic": "Canon's $10 Billion Chip Machine Gamble",
+   "wiki": "Nanoimprint lithography",
    "graphics": 3
   }
  ],
