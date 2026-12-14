@@ -80,7 +80,8 @@
   "Tongaat Hulett",
   "Congo Airways",
   "Tunisair",
-  "Steinhoff International"
+  "Steinhoff International",
+  "Precision Air"
  ],
  "uploads": [
   {
@@ -907,6 +908,15 @@
    "topic": "Markus Jooste's $7.4 Billion Steinhoff Scandal",
    "wiki": "Steinhoff International",
    "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "Michael Shirima's $32 Million Precision Air Turmoil",
+   "id": "jU9VuD7lOCQ",
+   "date": "2026-12-14 05:07",
+   "topic": "Michael Shirima's $100 Million Precision Air Turmoil",
+   "wiki": "Precision Air",
+   "graphics": 5
   }
  ],
  "insights": {
