@@ -80,7 +80,8 @@
   "L3Harris",
   "Nammo",
   "Constellation Energy",
-  "Electrical steel"
+  "Electrical steel",
+  "Semiconductor Manufacturing International Corporation"
  ],
  "uploads": [
   {
@@ -937,6 +938,15 @@
    "topic": "The $4.2B Grid Chokepoint: The AI Blackout War",
    "wiki": "Electrical steel",
    "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "Chip War: The Multibillion-Dollar SMIC Gamble Challenging the US Blockade",
+   "id": "cZDcIk-B2IY",
+   "date": "2026-12-14 04:30",
+   "topic": "War: The $10B SMIC Gamble Breaking the US Chip Blockade",
+   "wiki": "Semiconductor Manufacturing International Corporation",
+   "graphics": 9
   }
  ],
  "insights": {
