@@ -82,7 +82,8 @@
   "Constellation Energy",
   "Electrical steel",
   "Semiconductor Manufacturing International Corporation",
-  "Nanoimprint lithography"
+  "Nanoimprint lithography",
+  "Hexcel"
  ],
  "uploads": [
   {
@@ -966,6 +967,15 @@
    "topic": "Canon's $10 Billion Chip Machine Gamble",
    "wiki": "Nanoimprint lithography",
    "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "Pentagon's Stealth Carbon Chokepoint #Shorts",
+   "id": "oxI1X4UA_8M",
+   "date": "2026-12-15 12:02",
+   "topic": "America's $1.5B Carbon Stealth Chokepoint",
+   "wiki": "Hexcel",
+   "graphics": 2
   }
  ],
  "insights": {
