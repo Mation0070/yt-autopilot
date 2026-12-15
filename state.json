@@ -82,7 +82,8 @@
   "Tunisair",
   "Steinhoff International",
   "Precision Air",
-  "Royal Air Maroc"
+  "Royal Air Maroc",
+  "Air Côte d'Ivoire"
  ],
  "uploads": [
   {
@@ -935,6 +936,15 @@
    "date": "2026-12-15 08:22",
    "topic": "King Mohammed VI's $2.5B Aviation Gamble: Royal Air Maroc's Expansion War",
    "wiki": "Royal Air Maroc",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "Ouattara's West Africa Aviation Gamble #Shorts",
+   "id": "yHkBK6zSVLk",
+   "date": "2026-12-15 13:17",
+   "topic": "Air Côte d'Ivoire: Ouattara's $300M Francophone Aviation War",
+   "wiki": "Air Côte d'Ivoire",
    "graphics": 3
   }
  ],
