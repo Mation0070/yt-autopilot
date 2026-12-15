@@ -83,7 +83,8 @@
   "Electrical steel",
   "Semiconductor Manufacturing International Corporation",
   "Nanoimprint lithography",
-  "Hexcel"
+  "Hexcel",
+  "Wärtsilä"
  ],
  "uploads": [
   {
@@ -976,6 +977,15 @@
    "topic": "America's $1.5B Carbon Stealth Chokepoint",
    "wiki": "Hexcel",
    "graphics": 2
+  },
+  {
+   "kind": "short",
+   "title": "The Engine Powering Global Trade: A Strategic Shift",
+   "id": "LczradYLg7g",
+   "date": "2026-12-15 16:13",
+   "topic": "The Engine That Rules Global Trade",
+   "wiki": "Wärtsilä",
+   "graphics": 3
   }
  ],
  "insights": {
