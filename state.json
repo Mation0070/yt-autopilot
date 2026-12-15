@@ -81,7 +81,8 @@
   "Congo Airways",
   "Tunisair",
   "Steinhoff International",
-  "Precision Air"
+  "Precision Air",
+  "Royal Air Maroc"
  ],
  "uploads": [
   {
@@ -925,6 +926,15 @@
    "date": "2026-12-14 07:00",
    "topic": "Michael Shirima's $100 Million Precision Air Turmoil",
    "wiki": "Precision Air",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "Morocco’s Airline Gamble #Shorts",
+   "id": "_FQS2k-gtug",
+   "date": "2026-12-15 08:22",
+   "topic": "King Mohammed VI's $2.5B Aviation Gamble: Royal Air Maroc's Expansion War",
+   "wiki": "Royal Air Maroc",
    "graphics": 3
   }
  ],
