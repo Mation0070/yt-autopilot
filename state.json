@@ -929,25 +929,28 @@
   }
  ],
  "insights": {
-  "date": "2026-12-07",
+  "date": "2026-12-15",
   "learnings": [
-   "Focus topic selection heavily on African aviation, state-backed enterprise failures, and high-dollar corporate collapses.",
-   "Structure titles using the winning formula: '[Leader/Founder Name]'s $[Amount] [Company/Country] [Gamble/Collapse/Turmoil]'.",
-   "Hook viewers in the first 3 seconds with the exact financial figure at risk (e.g., '$1 Billion', '$453 Million').",
-   "Keep Shorts target duration between 30 to 45 seconds to maintain watch percentages above 65%.",
-   "Pause production on long-form content until the Shorts audience grows sufficiently to cross-promote.",
-   "Avoid broad tech/fintech startup profiles (Paystack, Flutterwave, OPay) as they consistently underperform compared to state infrastructure scandals."
+   "Lead titles with named political leaders or executives tied directly to high-dollar figures (e.g., 'Leader Name + $XXM/B + Crisis/Gamble').",
+   "Focus heavily on the African aviation sector (flag carriers, airport megaprojects, airline liquidations), which consistently drives your highest viewership.",
+   "Use dramatic power words like 'Gamble', 'Collapse', and 'Turmoil' instead of passive educational phrasing like 'Inside', 'Story', or 'Evolution'.",
+   "Adapt winning Short topics into 4–8 minute investigative long-form case studies, mirroring the success of the Tongaat Hulett collapse video.",
+   "Add an explicit visual or verbal call-to-action in the final 5 seconds of Shorts, as sub-conversion is virtually zero despite 1,000-view runs.",
+   "Avoid dry corporate history or founder praise profiles; audiences clearly favor forensic post-mortems of financial disasters over standard billionaire success stories."
   ],
   "double_down": [
-   "African Airline Crises & Bailouts (e.g., South African Airways' $3B Bailout, EgyptAir's Debt Struggle, TACV Cabo Verde)",
-   "Billion-Dollar State Infrastructure Gambles featuring Head-of-State names (e.g., Mega Dam projects, Deep Sea Ports)",
-   "Shorts titles containing strong tension words: 'Gamble', 'Collapse', 'Debt Crisis', 'Turmoil', 'Scandal'"
+   "South African Airways (SAA): The Multi-Billion Dollar Bailout Black Hole",
+   "William Ruto's $1.8B Adani Airport Gamble",
+   "Air Peace: The High-Stakes Battle Against European Gatekeepers",
+   "How Steinhoff's €10B Fraud Was Discovered (Long-Form Investigative Deep Dive)",
+   "Air Côte d'Ivoire: The West African Aviation War",
+   "Kenya Airways' $1B Engine & Debt Trap"
   ],
   "avoid": [
-   "Long-form documentary videos in the current channel stage",
-   "African Fintech and Payment Gateway profiles (Flutterwave, OPay, Interswitch)",
-   "Titles that lack specific dollar figures or dramatic narrative conflicts",
-   "Generic company success stories without political friction or financial turmoil"
+   "Broad macroeconomic overviews without human drama (e.g., 'The Nigerian Naira: 50 Years of Currency Evolution')",
+   "Standard entrepreneurial puff pieces or generic profiles (e.g., 'How Mo Ibrahim Sold Celtel', 'How Obasanjo Built Nigeria's Farming Empire')",
+   "Passive institutional explanations (e.g., 'Inside NNPC: How Nigeria Manages Its Oil Revenue')",
+   "Vague, low-stakes bribery or sting stories without recognizable brands or massive numbers"
   ]
  },
  "teased": [
@@ -966,5 +969,8 @@
   "0-u32K6KCEs",
   "0lwRwOZ57R0",
   "jU9VuD7lOCQ"
- ]
+ ],
+ "tuning": {
+  "long_minutes": 7
+ }
 }
