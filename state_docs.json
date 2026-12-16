@@ -84,7 +84,8 @@
   "Semiconductor Manufacturing International Corporation",
   "Nanoimprint lithography",
   "Hexcel",
-  "Wärtsilä"
+  "Wärtsilä",
+  "Thales Group"
  ],
  "uploads": [
   {
@@ -986,6 +987,15 @@
    "topic": "The Engine That Rules Global Trade",
    "wiki": "Wärtsilä",
    "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "Europe's €22B Defense Giant: The Secret Radar Chokepoint",
+   "id": "fSpVOOuoGog",
+   "date": "2026-12-16 06:35",
+   "topic": "Europe's $40B Defense Radar Empire",
+   "wiki": "Thales Group",
+   "graphics": 7
   }
  ],
  "insights": {
