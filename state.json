@@ -83,7 +83,8 @@
   "Steinhoff International",
   "Precision Air",
   "Royal Air Maroc",
-  "Air Côte d'Ivoire"
+  "Air Côte d'Ivoire",
+  "Air Afrique"
  ],
  "uploads": [
   {
@@ -945,6 +946,15 @@
    "date": "2026-12-15 13:17",
    "topic": "Air Côte d'Ivoire: Ouattara's $300M Francophone Aviation War",
    "wiki": "Air Côte d'Ivoire",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "Why Africa's Aviation Giant Collapsed #Shorts",
+   "id": "q01JmvQ-upQ",
+   "date": "2026-12-16 05:07",
+   "topic": "Air Afrique's $450M Liquidation: How West Africa's Megacarrier Collapsed",
+   "wiki": "Air Afrique",
    "graphics": 3
   }
  ],
