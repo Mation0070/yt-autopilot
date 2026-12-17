@@ -86,7 +86,8 @@
   "Hexcel",
   "Wärtsilä",
   "Thales Group",
-  "Beryllium"
+  "Beryllium",
+  "Tritium"
  ],
  "uploads": [
   {
@@ -1014,6 +1015,15 @@
    "date": "2026-12-16 09:46",
    "topic": "America's $800M Beryllium Monopoly",
    "wiki": "Beryllium",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "America's Ticking Nuclear Gas Dilemma #Shorts",
+   "id": "-tePLmsjtiU",
+   "date": "2026-12-17 02:13",
+   "topic": "The Expiring Gas Crippling America's Nuclear Deterrent",
+   "wiki": "Tritium",
    "graphics": 3
   }
  ],
