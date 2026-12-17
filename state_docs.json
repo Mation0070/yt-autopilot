@@ -87,7 +87,8 @@
   "Wärtsilä",
   "Thales Group",
   "Beryllium",
-  "Tritium"
+  "Tritium",
+  "Murata Manufacturing"
  ],
  "uploads": [
   {
@@ -1025,6 +1026,15 @@
    "topic": "The Expiring Gas Crippling America's Nuclear Deterrent",
    "wiki": "Tritium",
    "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "The $1T Japanese Chokepoint Grounding Modern Militaries",
+   "id": "6Obm3w91YF4",
+   "date": "2026-12-17 18:37",
+   "topic": "The Micro-Capacitor Monopoly Armed Forces Can't Fight Without",
+   "wiki": "Murata Manufacturing",
+   "graphics": 7
   }
  ],
  "insights": {
