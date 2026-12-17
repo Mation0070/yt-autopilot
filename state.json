@@ -85,7 +85,8 @@
   "Royal Air Maroc",
   "Air Côte d'Ivoire",
   "Air Afrique",
-  "Crane Bank"
+  "Crane Bank",
+  "Ghana Airways"
  ],
  "uploads": [
   {
@@ -974,6 +975,15 @@
    "date": "2026-12-16 08:14",
    "topic": "Sudhir Ruparelia's $100M Crane Bank Collapse",
    "wiki": "Crane Bank",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "Nkrumah's $17.5M Airline Gamble #Shorts",
+   "id": "EtIUPzuML6g",
+   "date": "2026-12-17 17:24",
+   "topic": "Ghana Airways' $160M Debt Grounding",
+   "wiki": "Ghana Airways",
    "graphics": 3
   }
  ],
