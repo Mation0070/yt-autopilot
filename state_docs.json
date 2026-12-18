@@ -89,7 +89,8 @@
   "Beryllium",
   "Tritium",
   "Murata Manufacturing",
-  "Single crystal"
+  "Single crystal",
+  "SOSUS"
  ],
  "uploads": [
   {
@@ -1053,6 +1054,15 @@
    "date": "2026-12-18 01:21",
    "topic": "The Impossible Metal Monopolizing Jet Engines: Single-Crystal Superalloys",
    "wiki": "Single crystal",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "How the Pentagon Wired the Ocean to Track Submarines #Shorts",
+   "id": "G0rPAfAP-Hg",
+   "date": "2026-12-18 19:49",
+   "topic": "America's $5B Undersea Spy Wall",
+   "wiki": "SOSUS",
    "graphics": 3
   }
  ],
