@@ -88,7 +88,8 @@
   "Thales Group",
   "Beryllium",
   "Tritium",
-  "Murata Manufacturing"
+  "Murata Manufacturing",
+  "Single crystal"
  ],
  "uploads": [
   {
@@ -1044,6 +1045,15 @@
    "topic": "The Micro-Capacitor Monopoly Armed Forces Can't Fight Without",
    "wiki": "Murata Manufacturing",
    "graphics": 2
+  },
+  {
+   "kind": "short",
+   "title": "The Secret Jet Engine Chokepoint #Shorts",
+   "id": "rAtbg0bITZ8",
+   "date": "2026-12-18 01:21",
+   "topic": "The Impossible Metal Monopolizing Jet Engines: Single-Crystal Superalloys",
+   "wiki": "Single crystal",
+   "graphics": 3
   }
  ],
  "insights": {
