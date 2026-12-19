@@ -90,7 +90,8 @@
   "Nakumatt",
   "Ajaokuta Steel Mill",
   "Kola Aluko",
-  "Camair-Co"
+  "Camair-Co",
+  "Zambia Airways"
  ],
  "uploads": [
   {
@@ -1034,6 +1035,15 @@
    "topic": "Paul Biya's $200M Camair-Co Bailout Turmoil",
    "wiki": "Camair-Co",
    "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "Frederick Chiluba's Airline Gamble: The Zambia Airways Collapse",
+   "id": "pTdyRj3y048",
+   "date": "2026-12-19 18:51",
+   "topic": "Frederick Chiluba's $100M Liquidation: The Demise of Zambia Airways",
+   "wiki": "Zambia Airways",
+   "graphics": 4
   }
  ],
  "insights": {
