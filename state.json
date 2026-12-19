@@ -89,7 +89,8 @@
   "Ghana Airways",
   "Nakumatt",
   "Ajaokuta Steel Mill",
-  "Kola Aluko"
+  "Kola Aluko",
+  "Camair-Co"
  ],
  "uploads": [
   {
@@ -1023,6 +1024,15 @@
    "date": "2026-12-18 21:13",
    "topic": "Kola Aluko's $1.7B Oil Arbitrage: Megayachts, Default, and Federal Forfeiture",
    "wiki": "Kola Aluko",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "Paul Biya's Airline Bailout Turmoil #Shorts",
+   "id": "SyW7QBbFmRM",
+   "date": "2026-12-19 15:46",
+   "topic": "Paul Biya's $200M Camair-Co Bailout Turmoil",
+   "wiki": "Camair-Co",
    "graphics": 3
   }
  ],
