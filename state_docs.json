@@ -90,7 +90,8 @@
   "Tritium",
   "Murata Manufacturing",
   "Single crystal",
-  "SOSUS"
+  "SOSUS",
+  "Photoresist"
  ],
  "uploads": [
   {
@@ -1064,6 +1065,15 @@
    "topic": "America's $5B Undersea Spy Wall",
    "wiki": "SOSUS",
    "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "The Hidden Chemical Powering Global Microchips #Shorts",
+   "id": "jqsLXBEpNsg",
+   "date": "2026-12-19 01:07",
+   "topic": "Japan's Secret $10B Microchip Chokepoint",
+   "wiki": "Photoresist",
+   "graphics": 2
   }
  ],
  "insights": {
