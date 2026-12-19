@@ -91,7 +91,8 @@
   "Murata Manufacturing",
   "Single crystal",
   "SOSUS",
-  "Photoresist"
+  "Photoresist",
+  "Wolfspeed"
  ],
  "uploads": [
   {
@@ -1074,6 +1075,15 @@
    "topic": "Japan's Secret $10B Microchip Chokepoint",
    "wiki": "Photoresist",
    "graphics": 2
+  },
+  {
+   "kind": "long",
+   "title": "The Pentagon’s $5B Silicon Carbide Trap",
+   "id": "HXTEsB3hv-o",
+   "date": "2026-12-19 17:58",
+   "topic": "America's $5B Silicon Carbide Trap",
+   "wiki": "Wolfspeed",
+   "graphics": 8
   }
  ],
  "insights": {
