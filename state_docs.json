@@ -93,7 +93,8 @@
   "SOSUS",
   "Photoresist",
   "Wolfspeed",
-  "Huntington Ingalls Industries"
+  "Huntington Ingalls Industries",
+  "Zeiss (company)"
  ],
  "uploads": [
   {
@@ -1103,6 +1104,15 @@
    "topic": "US vs China: America's $110B Supercarrier Shipyard Crisis",
    "wiki": "Huntington Ingalls Industries",
    "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "The German Chip Chokepoint #Shorts",
+   "id": "KMSmobW9Im0",
+   "date": "2026-12-20 19:08",
+   "topic": "The $100B Chipmaking Monopoly Nobody Talks About",
+   "wiki": "Zeiss (company)",
+   "graphics": 2
   }
  ],
  "insights": {
