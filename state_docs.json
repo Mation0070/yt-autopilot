@@ -92,7 +92,8 @@
   "Single crystal",
   "SOSUS",
   "Photoresist",
-  "Wolfspeed"
+  "Wolfspeed",
+  "Huntington Ingalls Industries"
  ],
  "uploads": [
   {
@@ -1093,6 +1094,15 @@
    "topic": "America's $5B Silicon Carbide Trap",
    "wiki": "Wolfspeed",
    "graphics": 2
+  },
+  {
+   "kind": "short",
+   "title": "US vs China: America's Supercarrier Trap #Shorts",
+   "id": "5j6K4Xq_vRY",
+   "date": "2026-12-20 00:36",
+   "topic": "US vs China: America's $110B Supercarrier Shipyard Crisis",
+   "wiki": "Huntington Ingalls Industries",
+   "graphics": 3
   }
  ],
  "insights": {
