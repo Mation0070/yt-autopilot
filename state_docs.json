@@ -1133,6 +1133,15 @@
    "topic": "The $10B Rocket Motor Chokepoint",
    "wiki": "Aerojet Rocketdyne",
    "graphics": 6
+  },
+  {
+   "kind": "short",
+   "title": "The $4.7B Rocket Motor Trap #Shorts",
+   "id": "KIT5H05DTAc",
+   "date": "2026-12-21 22:28",
+   "topic": "The $10B Rocket Motor Chokepoint",
+   "wiki": "Aerojet Rocketdyne",
+   "graphics": 3
   }
  ],
  "insights": {
@@ -1179,7 +1188,8 @@
   "cZDcIk-B2IY",
   "fSpVOOuoGog",
   "6Obm3w91YF4",
-  "HXTEsB3hv-o"
+  "HXTEsB3hv-o",
+  "gbNj4oIxLkI"
  ],
  "tuning": {
   "long_minutes": 10
