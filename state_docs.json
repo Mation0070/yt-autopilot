@@ -95,7 +95,8 @@
   "Wolfspeed",
   "Huntington Ingalls Industries",
   "Zeiss (company)",
-  "General Atomics"
+  "General Atomics",
+  "Aerojet Rocketdyne"
  ],
  "uploads": [
   {
@@ -1123,6 +1124,15 @@
    "topic": "Pentagon's $3B Drone Monopoly: General Atomics' Secret",
    "wiki": "General Atomics",
    "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "The Rocket Motor Chokepoint Trapping the US Military",
+   "id": "gbNj4oIxLkI",
+   "date": "2026-12-21 21:55",
+   "topic": "The $10B Rocket Motor Chokepoint",
+   "wiki": "Aerojet Rocketdyne",
+   "graphics": 6
   }
  ],
  "insights": {
