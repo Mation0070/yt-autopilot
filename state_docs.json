@@ -97,7 +97,8 @@
   "Zeiss (company)",
   "General Atomics",
   "Aerojet Rocketdyne",
-  "Samsung Electronics"
+  "Samsung Electronics",
+  "Rhenium"
  ],
  "uploads": [
   {
@@ -1151,6 +1152,15 @@
    "date": "2026-12-22 03:22",
    "topic": "The $30B AI Memory Failure",
    "wiki": "Samsung Electronics",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "The Jet Engine Chokepoint #Shorts",
+   "id": "GCKIU3Tz5oA",
+   "date": "2026-12-22 20:48",
+   "topic": "The $10B Jet Engine Gamble: Rhenium",
+   "wiki": "Rhenium",
    "graphics": 3
   }
  ],
