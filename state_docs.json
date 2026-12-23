@@ -99,7 +99,8 @@
   "Aerojet Rocketdyne",
   "Samsung Electronics",
   "Rhenium",
-  "CMOC Group Limited"
+  "CMOC Group Limited",
+  "DJI"
  ],
  "uploads": [
   {
@@ -1172,6 +1173,15 @@
    "topic": "China's $2.6B Cobalt Chokepoint in the Congo",
    "wiki": "CMOC Group Limited",
    "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "The $15B Drone Chokepoint the Pentagon Can't Escape",
+   "id": "-CoZ1U6N9oM",
+   "date": "2026-12-23 19:46",
+   "topic": "The $15B Drone Monopoly the Pentagon Failed to Ban",
+   "wiki": "DJI",
+   "graphics": 7
   }
  ],
  "insights": {
