@@ -97,7 +97,8 @@
   "Passenger Rail Agency of South Africa",
   "Jimoh Ibrahim",
   "Cecilia Ibru",
-  "Public Investment Corporation"
+  "Public Investment Corporation",
+  "Port Harcourt Refining Company"
  ],
  "uploads": [
   {
@@ -1121,6 +1122,15 @@
    "date": "2026-12-22 21:58",
    "topic": "The R2 Trillion PIC Corruption Scandal",
    "wiki": "Public Investment Corporation",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "Nigeria’s $1.5B Refinery Gamble #Shorts",
+   "id": "LXoCi4DBxiQ",
+   "date": "2026-12-23 17:53",
+   "topic": "Nigeria’s $1.5B Dormant Refinery Gamble",
+   "wiki": "Port Harcourt Refining Company",
    "graphics": 3
   }
  ],
