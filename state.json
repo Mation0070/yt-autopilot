@@ -100,7 +100,8 @@
   "Public Investment Corporation",
   "Port Harcourt Refining Company",
   "Lonmin",
-  "Kenya Standard Gauge Railway"
+  "Kenya Standard Gauge Railway",
+  "Inga dams"
  ],
  "uploads": [
   {
@@ -1151,6 +1152,15 @@
    "date": "2026-12-24 17:41",
    "topic": "Kenya's $4.7B SGR Railway Gamble",
    "wiki": "Kenya Standard Gauge Railway",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "Africa's Hydroelectric Gamble #Shorts",
+   "id": "mAjqWj5-hZA",
+   "date": "2026-12-24 21:53",
+   "topic": "The $14B Grand Inga Hydroelectric Gamble",
+   "wiki": "Inga dams",
    "graphics": 3
   }
  ],
