@@ -100,7 +100,8 @@
   "Samsung Electronics",
   "Rhenium",
   "CMOC Group Limited",
-  "DJI"
+  "DJI",
+  "Albemarle Corporation"
  ],
  "uploads": [
   {
@@ -1191,6 +1192,15 @@
    "topic": "The $15B Drone Monopoly the Pentagon Failed to Ban",
    "wiki": "DJI",
    "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "Inside the $5B Lithium Supply Battle #Shorts",
+   "id": "5vpGYa6MRdY",
+   "date": "2026-12-24 02:09",
+   "topic": "The $15B Lithium Refining Trap",
+   "wiki": "Albemarle Corporation",
+   "graphics": 2
   }
  ],
  "insights": {
