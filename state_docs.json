@@ -101,7 +101,8 @@
   "Rhenium",
   "CMOC Group Limited",
   "DJI",
-  "Albemarle Corporation"
+  "Albemarle Corporation",
+  "Lithium iron phosphate battery"
  ],
  "uploads": [
   {
@@ -1201,6 +1202,15 @@
    "topic": "The $15B Lithium Refining Trap",
    "wiki": "Albemarle Corporation",
    "graphics": 2
+  },
+  {
+   "kind": "short",
+   "title": "China’s EV Battery Chokepoint #Shorts",
+   "id": "xfVcbSDJZac",
+   "date": "2026-12-24 20:34",
+   "topic": "The $40B EV Battery Chokepoint: LFP Batteries",
+   "wiki": "Lithium iron phosphate battery",
+   "graphics": 3
   }
  ],
  "insights": {
