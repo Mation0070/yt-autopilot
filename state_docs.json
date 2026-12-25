@@ -103,7 +103,8 @@
   "DJI",
   "Albemarle Corporation",
   "Lithium iron phosphate battery",
-  "Dry dock"
+  "Dry dock",
+  "Supermicro"
  ],
  "uploads": [
   {
@@ -1221,6 +1222,15 @@
    "topic": "The $60B Dry Dock Trap Crippling the US Navy",
    "wiki": "Dry dock",
    "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "The $80B AI Chokepoint: Why Washington Is Investigating Supermicro",
+   "id": "EivxiXI-SrA",
+   "date": "2026-12-25 19:40",
+   "topic": "The $30B AI Hardware Gamble: The High-Stakes Crisis Threatening Server Infrastructure",
+   "wiki": "Supermicro",
+   "graphics": 9
   }
  ],
  "insights": {
