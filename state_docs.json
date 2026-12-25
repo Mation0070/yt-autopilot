@@ -1231,6 +1231,15 @@
    "topic": "The $30B AI Hardware Gamble: The High-Stakes Crisis Threatening Server Infrastructure",
    "wiki": "Supermicro",
    "graphics": 9
+  },
+  {
+   "kind": "short",
+   "title": "The $22B AI Hardware Gamble #Shorts",
+   "id": "GgNQusaUKpQ",
+   "date": "2026-12-25 20:29",
+   "topic": "The $30B AI Hardware Gamble: The High-Stakes Crisis Threatening Server Infrastructure",
+   "wiki": "Supermicro",
+   "graphics": 3
   }
  ],
  "insights": {
@@ -1279,7 +1288,8 @@
   "6Obm3w91YF4",
   "HXTEsB3hv-o",
   "gbNj4oIxLkI",
-  "-CoZ1U6N9oM"
+  "-CoZ1U6N9oM",
+  "EivxiXI-SrA"
  ],
  "tuning": {
   "long_minutes": 10
