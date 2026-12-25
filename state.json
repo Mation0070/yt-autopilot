@@ -102,7 +102,8 @@
   "Lonmin",
   "Kenya Standard Gauge Railway",
   "Inga dams",
-  "Dana Air"
+  "Dana Air",
+  "Mango (airline)"
  ],
  "uploads": [
   {
@@ -1172,6 +1173,15 @@
    "topic": "Dana Air: The $50M Safety Scandal and Grounding",
    "wiki": "Dana Air",
    "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "The Airline Collapse: Inside The Fall of Mango",
+   "id": "bObadNMY0ok",
+   "date": "2026-12-25 19:55",
+   "topic": "The R2.8B Airline Collapse: Inside The Bankruptcy of Mango Airlines",
+   "wiki": "Mango (airline)",
+   "graphics": 4
   }
  ],
  "insights": {
