@@ -101,7 +101,8 @@
   "Port Harcourt Refining Company",
   "Lonmin",
   "Kenya Standard Gauge Railway",
-  "Inga dams"
+  "Inga dams",
+  "Dana Air"
  ],
  "uploads": [
   {
@@ -1161,6 +1162,15 @@
    "date": "2026-12-24 21:53",
    "topic": "The $14B Grand Inga Hydroelectric Gamble",
    "wiki": "Inga dams",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "How Nigeria's Dana Air Finally Collapsed #Shorts",
+   "id": "ak2KqvSXtl4",
+   "date": "2026-12-25 17:41",
+   "topic": "Dana Air: The $50M Safety Scandal and Grounding",
+   "wiki": "Dana Air",
    "graphics": 3
   }
  ],
