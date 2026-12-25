@@ -102,7 +102,8 @@
   "CMOC Group Limited",
   "DJI",
   "Albemarle Corporation",
-  "Lithium iron phosphate battery"
+  "Lithium iron phosphate battery",
+  "Dry dock"
  ],
  "uploads": [
   {
@@ -1210,6 +1211,15 @@
    "date": "2026-12-24 20:34",
    "topic": "The $40B EV Battery Chokepoint: LFP Batteries",
    "wiki": "Lithium iron phosphate battery",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "The Navy's Hidden Dry Dock Bottleneck #Shorts",
+   "id": "xODEPpRutkE",
+   "date": "2026-12-25 02:05",
+   "topic": "The $60B Dry Dock Trap Crippling the US Navy",
+   "wiki": "Dry dock",
    "graphics": 3
   }
  ],
