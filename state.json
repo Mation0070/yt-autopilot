@@ -104,7 +104,8 @@
   "Inga dams",
   "Dana Air",
   "Mango (airline)",
-  "Dangote refinery"
+  "Dangote refinery",
+  "Afren"
  ],
  "uploads": [
   {
@@ -1200,6 +1201,15 @@
    "date": "2026-12-26 16:57",
    "topic": "The $20B Dangote Refinery Fuel Gamble",
    "wiki": "Dangote refinery",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "The $1.7B Nigerian Oil Collapse #Shorts",
+   "id": "ciZ17Q8rOHs",
+   "date": "2026-12-26 20:49",
+   "topic": "Afren: The $1.7B Oil Bribery and Bankruptcy Collapse",
+   "wiki": "Afren",
    "graphics": 3
   }
  ],
