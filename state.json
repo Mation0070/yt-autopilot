@@ -103,7 +103,8 @@
   "Kenya Standard Gauge Railway",
   "Inga dams",
   "Dana Air",
-  "Mango (airline)"
+  "Mango (airline)",
+  "Dangote refinery"
  ],
  "uploads": [
   {
@@ -1190,6 +1191,15 @@
    "date": "2026-12-25 22:01",
    "topic": "The R2.8B Airline Collapse: Inside The Bankruptcy of Mango Airlines",
    "wiki": "Mango (airline)",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "The $20B Dangote Fuel Gamble #Shorts",
+   "id": "kYmvcP2WOXE",
+   "date": "2026-12-26 16:57",
+   "topic": "The $20B Dangote Refinery Fuel Gamble",
+   "wiki": "Dangote refinery",
    "graphics": 3
   }
  ],
