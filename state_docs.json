@@ -104,7 +104,8 @@
   "Albemarle Corporation",
   "Lithium iron phosphate battery",
   "Dry dock",
-  "Supermicro"
+  "Supermicro",
+  "Soitec"
  ],
  "uploads": [
   {
@@ -1239,6 +1240,15 @@
    "date": "2026-12-25 20:29",
    "topic": "The $30B AI Hardware Gamble: The High-Stakes Crisis Threatening Server Infrastructure",
    "wiki": "Supermicro",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "Inside the French Semiconductor Wafer Advantage #Shorts",
+   "id": "QQaw4VwX2Ls",
+   "date": "2026-12-26 02:03",
+   "topic": "The $10B Silicon Wafer Monopoly",
+   "wiki": "Soitec",
    "graphics": 3
   }
  ],
