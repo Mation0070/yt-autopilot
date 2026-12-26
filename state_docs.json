@@ -105,7 +105,8 @@
   "Lithium iron phosphate battery",
   "Dry dock",
   "Supermicro",
-  "Soitec"
+  "Soitec",
+  "ZPMC"
  ],
  "uploads": [
   {
@@ -1249,6 +1250,15 @@
    "date": "2026-12-26 02:03",
    "topic": "The $10B Silicon Wafer Monopoly",
    "wiki": "Soitec",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "The US Port Surveillance Chokepoint #Shorts",
+   "id": "XiaLBJnGSVE",
+   "date": "2026-12-26 19:28",
+   "topic": "The $20B US Port Surveillance Chokepoint: ZPMC",
+   "wiki": "ZPMC",
    "graphics": 3
   }
  ],
