@@ -106,7 +106,8 @@
   "Dry dock",
   "Supermicro",
   "Soitec",
-  "ZPMC"
+  "ZPMC",
+  "High Bandwidth Memory"
  ],
  "uploads": [
   {
@@ -1259,6 +1260,15 @@
    "date": "2026-12-26 19:28",
    "topic": "The $20B US Port Surveillance Chokepoint: ZPMC",
    "wiki": "ZPMC",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "Samsung’s AI Memory Chokepoint #Shorts",
+   "id": "x2gAoglYWHc",
+   "date": "2026-12-27 01:39",
+   "topic": "The HBM Memory War",
+   "wiki": "High Bandwidth Memory",
    "graphics": 3
   }
  ],
