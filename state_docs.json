@@ -107,7 +107,8 @@
   "Supermicro",
   "Soitec",
   "ZPMC",
-  "High Bandwidth Memory"
+  "High Bandwidth Memory",
+  "RTX Corporation"
  ],
  "uploads": [
   {
@@ -1270,6 +1271,15 @@
    "topic": "The HBM Memory War",
    "wiki": "High Bandwidth Memory",
    "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "America's Missile Supply Chain Trap",
+   "id": "0zDdKpKEfZM",
+   "date": "2026-12-27 18:39",
+   "topic": "America's $30B Missile Supply Chain Trap",
+   "wiki": "RTX Corporation",
+   "graphics": 7
   }
  ],
  "insights": {
