@@ -105,7 +105,8 @@
   "Dana Air",
   "Mango (airline)",
   "Dangote refinery",
-  "Afren"
+  "Afren",
+  "Nigeria Airways"
  ],
  "uploads": [
   {
@@ -1210,6 +1211,15 @@
    "date": "2026-12-26 20:49",
    "topic": "Afren: The $1.7B Oil Bribery and Bankruptcy Collapse",
    "wiki": "Afren",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "The $528M Nigeria Airways Collapse #Shorts",
+   "id": "S_IncmWs_ls",
+   "date": "2026-12-27 17:32",
+   "topic": "Nigeria Airways: The $528M Flying Elephant Collapse",
+   "wiki": "Nigeria Airways",
    "graphics": 3
   }
  ],
