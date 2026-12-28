@@ -1243,26 +1243,28 @@
   }
  ],
  "insights": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "learnings": [
-   "Use high-stakes financial figures (e.g., '$200M', 'R4.5B') in every title to trigger curiosity.",
-   "The 'Gamble' and 'Collapse' framing consistently outperforms 'Report' or 'Story' titles.",
-   "Aviation is your strongest pillar; stick to airline failures, bailouts, and airport infrastructure.",
-   "Shorts retention must hit 75%+ to trigger the algorithm; videos like the Tanzania Airline Gamble (88.6%) are your quality benchmark.",
-   "Long-form content on specific corporate scandals can perform as well as Shorts and should be your primary strategy for gaining loyal subscribers.",
-   "Small sample size note: Your 'EgyptAir' short achieved 121% retention, likely due to a seamless loop; replicate this technique to force repeat views.",
-   "Include a clear 'Why this matters to you' or a specific call to action, as your current sub-growth is lagging significantly behind your reach."
+   "Use the proven title formula: '[Leader/Tycoon Name]'s [Amount] [Company/Project] Gamble' or 'Collapse' (e.g., Macky Sall, Tinubu, Kagame).",
+   "Focus relentlessly on African aviation and high-profile state megaprojects; airline collapses consistently yield your highest baseline views and retention.",
+   "Always state exact currency figures in titles (e.g., '$200M', '$1B', 'R4.5B'); numbers establish instant stakes and authority.",
+   "Tighten the first 3 seconds of Shorts scripts to prevent retention drop-offs below 50%; top Shorts maintain 60%+ average percentage viewed.",
+   "Pair high-performing Shorts topics with 8-12 minute long-form deep dives, as demonstrated by the success of the Tongaat Hulett long-form video.",
+   "Target politically active, high-interest nations (Nigeria, South Africa, Uganda, Kenya, Senegal) where public infrastructure debates spark natural engagement."
   ],
   "double_down": [
-   "Deep dives into the 'Big 4' African airlines (Ethiopian, Kenya, South African, EgyptAir) and their debt structures.",
-   "The 'Gamble' series: focusing on massive government-funded infrastructure projects that are failing.",
-   "Corporate autopsy videos: Why specific African retail or tech giants failed (similar to the Tongaat Hulett success).",
-   "Billionaire 'Turmoil' stories: Focus on the downfall of specific high-net-worth individuals like the Gupta family or Isabel dos Santos."
+   "South African Airways (SAA): Pravin Gordhan's R50B Bailout Gamble",
+   "Nigeria Air: Hadi Sirika's $250M Phantom Airline Scandal",
+   "Kenya Airways: The $1B 'Project Mawingu' Expansion Disaster",
+   "Julius Malema & VBS Mutual Bank: The R2B Heist That Shook SA",
+   "Air Côte d'Ivoire: Ouattara's $500M West African Aviation War",
+   "Dangote's $20B Refinery vs NNPC: The Billion-Dollar Crude Standoff"
   ],
   "avoid": [
-   "Generic success stories or 'How they built it' content (e.g., Obasanjo or Motsepe) which get lower engagement than scandals.",
-   "Non-African business topics (e.g., Sultan of Brunei) as your audience appears localized to African geopolitics.",
-   "Titles without specific dollar amounts or power words like 'Collapse', 'Gamble', or 'Scandal'."
+   "Generic luxury/wealth profiles with low conflict (e.g., 'Johann Rupert: The King of Cartier')",
+   "Telecom and retail expansion stories without state corruption or collapse angles (e.g., Choppies, Airtel Africa)",
+   "Vague national project titles that omit the key decision-maker (e.g., 'Africa's Hydroelectric Gamble')",
+   "Inspirational rags-to-riches founder profiles (e.g., Cosmas Maduka) which underperform compared to scandal and collapse narratives"
   ]
  },
  "teased": [
