@@ -108,7 +108,8 @@
   "Soitec",
   "ZPMC",
   "High Bandwidth Memory",
-  "RTX Corporation"
+  "RTX Corporation",
+  "Neodymium magnet"
  ],
  "uploads": [
   {
@@ -1288,6 +1289,15 @@
    "date": "2026-12-27 19:32",
    "topic": "America's $30B Missile Supply Chain Trap",
    "wiki": "RTX Corporation",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "The Defense Chokepoint #Shorts",
+   "id": "QM7M7UEvA7c",
+   "date": "2026-12-28 01:59",
+   "topic": "China's Magnet Trap on US Fighter Jets",
+   "wiki": "Neodymium magnet",
    "graphics": 3
   }
  ],
