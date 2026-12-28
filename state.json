@@ -107,7 +107,8 @@
   "Dangote refinery",
   "Afren",
   "Nigeria Airways",
-  "Tatu City"
+  "Tatu City",
+  "Air Botswana"
  ],
  "uploads": [
   {
@@ -1239,6 +1240,15 @@
    "date": "2026-12-27 21:37",
    "topic": "Kenya’s $500M Satellite City Turmoil: The Bitter War Over Tatu City",
    "wiki": "Tatu City",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "Botswana's Airline Gamble #Shorts",
+   "id": "SSCRt-xKDtg",
+   "date": "2026-12-28 21:29",
+   "topic": "Air Botswana: Mokgweetsi Masisi's $40M Fleet Privatisation Gamble",
+   "wiki": "Air Botswana",
    "graphics": 3
   }
  ],
