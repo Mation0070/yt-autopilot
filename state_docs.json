@@ -1302,26 +1302,27 @@
   }
  ],
  "insights": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "learnings": [
-   "Hook with clear geopolitical stakes, specifically US vs. China or direct threats to US military/tech dominance.",
-   "Target script lengths that yield 40-55 seconds of high-pacing content, as videos in this range consistently maintain 60%+ average view percentage.",
-   "Include high-impact dollar amounts ($10B+) combined with power words like 'Chokepoint', 'Trap', or 'Gamble' in the video title.",
-   "Focus on physical hardware bottlenecks (semiconductors, rare earth minerals, submarine/carrier manufacturing) rather than abstract market trends.",
-   "Avoid overly short clips (<25s duration) which suffer from low average view percentage (30-40%) and fail to push through the Shorts feed algorithm.",
-   "Structure scripts around a single critical dependency or supply chain vulnerability rather than broad company overviews."
+   "Prioritize direct superpower rivalry (US vs. China) in titles, which reliably drives the highest view counts and retention.",
+   "Include high-stakes dollar figures ($10B+) combined with power words like 'Chokepoint' or 'Gamble' in the title hook.",
+   "Keep Short pacing tight to maintain 70%+ retention (30-45 seconds), as retention drops sharply on technical/niche defense explanations.",
+   "Introduce a dedicated call-to-action (on-screen text or pinned comment) because Shorts are failing to convert viewers into subscribers.",
+   "Avoid generic corporate bios (e.g., Eli Lilly, GM) unless directly framed around an active international crisis or strategic monopoly.",
+   "Consider testing 5-8 minute long-form documentaries; deep-dive geopolitical topics build stronger viewer loyalty than Shorts alone."
   ],
   "double_down": [
-   "US vs China semiconductor and AI chip chokepoints (TSMC, ASML, Japan/US chip supply chains)",
-   "Naval defense bottlenecks (US aircraft carriers, submarine shipyards, naval missile shortages)",
-   "Battery and rare earth mineral dependencies affecting military or EV infrastructure",
-   "High-dollar defense gamble breakdowns with explicit framing of winners vs losers"
+   "US vs China: The $40B Rare Earth Chokepoint Holding Taiwan Hostage",
+   "ASML's Secret Monopoly: The $350M Machine China Can't Build",
+   "Why China Is Cornering the World's $50B Cobalt Monopoly",
+   "The $100B AI Data Center Power Trap Threatening the US Grid",
+   "TSMC's Secret Factory: Why America's Military Can't Survive Without Taiwan"
   ],
   "avoid": [
-   "Generic corporate profiles without direct geopolitical conflict (e.g., Eli Lilly biotech, Canon chip machines)",
-   "Niche European or secondary NATO hardware topics (e.g., radar systems, Baltic sea islands, Suwałki Gap)",
-   "Low-duration shorts (<25s) with weak pacing that result in under 40% watch percentage",
-   "Titles that lack clear quantitative scale or high-stakes framing terms"
+   "Niche defense logistics and ammunition bottlenecks (e.g., 155mm shells, artillery challenges)",
+   "Non-geopolitical corporate business stories (e.g., Eli Lilly biotech rush, GM acquisitions)",
+   "Repetitive, vague titles lacking specific figures (e.g., 'The Jet Engine Chokepoint' without dollar values or nation stakes)",
+   "Overly technical component breakdowns without a geopolitical enemy attached (e.g., magnesium or melting metals)"
   ]
  },
  "teased": [
@@ -1352,6 +1353,6 @@
   "0zDdKpKEfZM"
  ],
  "tuning": {
-  "long_minutes": 10
+  "long_minutes": 9
  }
 }
