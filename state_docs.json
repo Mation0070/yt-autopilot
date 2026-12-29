@@ -110,7 +110,8 @@
   "High Bandwidth Memory",
   "RTX Corporation",
   "Neodymium magnet",
-  "RISC-V"
+  "RISC-V",
+  "BYD Company"
  ],
  "uploads": [
   {
@@ -1308,6 +1309,15 @@
    "date": "2026-12-29 00:11",
    "topic": "US vs China: The Open-Source Tech War Over RISC-V",
    "wiki": "RISC-V",
+   "graphics": 2
+  },
+  {
+   "kind": "short",
+   "title": "US vs China: The EV Empire Reshaping Detroit #Shorts",
+   "id": "qe6ntAgUhs4",
+   "date": "2026-12-29 04:14",
+   "topic": "The $15B EV War: How BYD is Threatening to Bankrupt Detroit",
+   "wiki": "BYD Company",
    "graphics": 2
   }
  ],
