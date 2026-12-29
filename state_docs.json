@@ -111,7 +111,8 @@
   "RTX Corporation",
   "Neodymium magnet",
   "RISC-V",
-  "BYD Company"
+  "BYD Company",
+  "Huawei"
  ],
  "uploads": [
   {
@@ -1318,6 +1319,15 @@
    "date": "2026-12-29 04:14",
    "topic": "The $15B EV War: How BYD is Threatening to Bankrupt Detroit",
    "wiki": "BYD Company",
+   "graphics": 2
+  },
+  {
+   "kind": "long",
+   "title": "US vs China: The ¥100B Semiconductor War Behind Huawei's Shift",
+   "id": "vvZCW-pfZlQ",
+   "date": "2026-12-29 20:49",
+   "topic": "US vs China: The $100B Semiconductor War Huawei Is Winning Back",
+   "wiki": "Huawei",
    "graphics": 2
   }
  ],
