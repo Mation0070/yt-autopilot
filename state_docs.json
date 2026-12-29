@@ -109,7 +109,8 @@
   "ZPMC",
   "High Bandwidth Memory",
   "RTX Corporation",
-  "Neodymium magnet"
+  "Neodymium magnet",
+  "RISC-V"
  ],
  "uploads": [
   {
@@ -1299,6 +1300,15 @@
    "topic": "China's Magnet Trap on US Fighter Jets",
    "wiki": "Neodymium magnet",
    "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "US vs China: The Open-Source Chip Chokepoint #Shorts",
+   "id": "NRcG_5kjQyc",
+   "date": "2026-12-29 00:11",
+   "topic": "US vs China: The Open-Source Tech War Over RISC-V",
+   "wiki": "RISC-V",
+   "graphics": 2
   }
  ],
  "insights": {
