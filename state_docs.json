@@ -114,7 +114,8 @@
   "BYD Company",
   "Huawei",
   "Lloyd's of London",
-  "Cross-Border Interbank Payment System"
+  "Cross-Border Interbank Payment System",
+  "Yangtze Memory Technologies"
  ],
  "uploads": [
   {
@@ -1358,6 +1359,15 @@
    "topic": "US vs China: Beijing’s $300B Gamble to Break the Dollar Monopoly",
    "wiki": "Cross-Border Interbank Payment System",
    "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "US vs China: The $24B Flash Memory War That Threatens Silicon Valley",
+   "id": "qe2vsV7yAGc",
+   "date": "2026-12-31 20:43",
+   "topic": "US vs China: The $20B Flash Memory War That Threatens Silicon Valley",
+   "wiki": "Yangtze Memory Technologies",
+   "graphics": 7
   }
  ],
  "insights": {
