@@ -113,7 +113,8 @@
   "RISC-V",
   "BYD Company",
   "Huawei",
-  "Lloyd's of London"
+  "Lloyd's of London",
+  "Cross-Border Interbank Payment System"
  ],
  "uploads": [
   {
@@ -1348,6 +1349,15 @@
    "topic": "The $500B Insurance Chokepoint: The Secret Market Controlling Trade",
    "wiki": "Lloyd's of London",
    "graphics": 2
+  },
+  {
+   "kind": "short",
+   "title": "US vs China: Beijing's $24T Dollar Chokepoint #Shorts",
+   "id": "5f9CEmhbzAo",
+   "date": "2026-12-31 02:31",
+   "topic": "US vs China: Beijing’s $300B Gamble to Break the Dollar Monopoly",
+   "wiki": "Cross-Border Interbank Payment System",
+   "graphics": 3
   }
  ],
  "insights": {
