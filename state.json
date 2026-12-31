@@ -112,7 +112,8 @@
   "First Bank of Nigeria",
   "Goldenberg scandal",
   "Uhuru Kenyatta",
-  "Abuja Light Rail"
+  "Abuja Light Rail",
+  "Lagos-Calabar Coastal Highway"
  ],
  "uploads": [
   {
@@ -1289,6 +1290,15 @@
    "date": "2026-12-30 23:15",
    "topic": "Nyesom Wike's $823M Abuja Light Rail Gamble",
    "wiki": "Abuja Light Rail",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "Tinubu's ₦15T Coastal Highway Gamble #Shorts",
+   "id": "TZdj4JdTeBY",
+   "date": "2026-12-31 18:23",
+   "topic": "Bola Tinubu's ₦15 Trillion Coastal Highway Gamble",
+   "wiki": "Lagos-Calabar Coastal Highway",
    "graphics": 3
   }
  ],
