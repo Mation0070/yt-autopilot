@@ -116,7 +116,8 @@
   "Lloyd's of London",
   "Cross-Border Interbank Payment System",
   "Yangtze Memory Technologies",
-  "Clarion–Clipperton zone"
+  "Clarion–Clipperton zone",
+  "COSCO Shipping"
  ],
  "uploads": [
   {
@@ -1387,6 +1388,15 @@
    "topic": "US vs China: The $100B Deep-Sea Mining Gamble for Critical Metals",
    "wiki": "Clarion–Clipperton zone",
    "graphics": 2
+  },
+  {
+   "kind": "long",
+   "title": "US vs China: The $26B Maritime Strategy Encircling Global Ports",
+   "id": "1RPBuPO2pLM",
+   "date": "2027-01-01 20:58",
+   "topic": "US vs China: The $50B Maritime Chokepoint Encircling Global Ports",
+   "wiki": "COSCO Shipping",
+   "graphics": 6
   }
  ],
  "insights": {
