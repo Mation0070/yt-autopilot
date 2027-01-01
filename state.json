@@ -114,7 +114,8 @@
   "Uhuru Kenyatta",
   "Abuja Light Rail",
   "Lagos-Calabar Coastal Highway",
-  "Intercontinental Bank"
+  "Intercontinental Bank",
+  "Karpowership"
  ],
  "uploads": [
   {
@@ -1318,6 +1319,15 @@
    "date": "2026-12-31 22:44",
    "topic": "Erastus Akingbola’s ₦346B Intercontinental Bank Looting Scandal",
    "wiki": "Intercontinental Bank",
+   "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "Karadeniz's 1,845 MW African Power Gamble #Shorts",
+   "id": "_WSfqdpr-tg",
+   "date": "2027-01-01 18:51",
+   "topic": "Orhan Karadeniz's $15B African Floating Power Gamble",
+   "wiki": "Karpowership",
    "graphics": 3
   }
  ],
