@@ -115,7 +115,8 @@
   "Abuja Light Rail",
   "Lagos-Calabar Coastal Highway",
   "Intercontinental Bank",
-  "Karpowership"
+  "Karpowership",
+  "Kusile Power Station"
  ],
  "uploads": [
   {
@@ -1329,6 +1330,15 @@
    "topic": "Orhan Karadeniz's $15B African Floating Power Gamble",
    "wiki": "Karpowership",
    "graphics": 3
+  },
+  {
+   "kind": "long",
+   "title": "Eskom's R233B Kusile Power Collapse",
+   "id": "VgH6igqnWbU",
+   "date": "2027-01-01 21:24",
+   "topic": "Brian Molefe's R161B Kusile Power Disaster",
+   "wiki": "Kusile Power Station",
+   "graphics": 5
   }
  ],
  "insights": {
