@@ -117,7 +117,8 @@
   "Cross-Border Interbank Payment System",
   "Yangtze Memory Technologies",
   "Clarion–Clipperton zone",
-  "COSCO Shipping"
+  "COSCO Shipping",
+  "Broadcom"
  ],
  "uploads": [
   {
@@ -1406,6 +1407,15 @@
    "topic": "US vs China: The $50B Maritime Chokepoint Encircling Global Ports",
    "wiki": "COSCO Shipping",
    "graphics": 3
+  },
+  {
+   "kind": "short",
+   "title": "US vs China: The $2T AI Powerhouse #Shorts",
+   "id": "ih7b3_Il4s8",
+   "date": "2027-01-02 02:29",
+   "topic": "US vs China: Broadcom's $600B AI Network Monopoly",
+   "wiki": "Broadcom",
+   "graphics": 1
   }
  ],
  "insights": {
